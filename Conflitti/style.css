@@ -1,0 +1,80 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f3f4f6;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    color: #243b53;
+}
+
+.controlli {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: end;
+    background: #eef2f6;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+select, button {
+    padding: 9px;
+    font-size: 15px;
+}
+
+button {
+    border: 0;
+    background: #315b7d;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #24445e;
+}
+
+.tabella {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #e7edf2;
+}
+
+tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.grafico {
+    height: 400px;
+}
+
+.nota {
+    margin-top: 25px;
+    padding: 12px;
+    background: #fff7df;
+    font-size: 14px;
+}
