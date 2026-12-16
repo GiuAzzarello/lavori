@@ -1,0 +1,90 @@
+
+{
+    "paesi": {
+
+        "Italia": [
+            {"anno": 1975, "stipendio_medio": 15000, "alimentari": 4900, "affitto": 2900, "trasporti": 900},
+            {"anno": 1990, "stipendio_medio": 19400, "alimentari": 6900, "affitto": 5200, "trasporti": 1350},
+            {"anno": 2005, "stipendio_medio": 26800, "alimentari": 9400, "affitto": 7100, "trasporti": 1800},
+            {"anno": 2020, "stipendio_medio": 34900, "alimentari": 11500, "affitto": 8800, "trasporti": 2300},
+            {"anno": 2025, "stipendio_medio": 37800, "alimentari": 12500, "affitto": 10000, "trasporti": 2550}
+        ],
+
+        "Francia": [
+            {"anno": 1975, "stipendio_medio": 17000, "alimentari": 5100, "affitto": 3300, "trasporti": 1000},
+            {"anno": 1990, "stipendio_medio": 22100, "alimentari": 7200, "affitto": 5900, "trasporti": 1500},
+            {"anno": 2005, "stipendio_medio": 30700, "alimentari": 9800, "affitto": 8000, "trasporti": 2050},
+            {"anno": 2020, "stipendio_medio": 40300, "alimentari": 12000, "affitto": 10000, "trasporti": 2550},
+            {"anno": 2025, "stipendio_medio": 43700, "alimentari": 13000, "affitto": 11400, "trasporti": 2850}
+        ],
+
+        "Germania": [
+            {"anno": 1975, "stipendio_medio": 18500, "alimentari": 5200, "affitto": 3400, "trasporti": 1050},
+            {"anno": 1990, "stipendio_medio": 24200, "alimentari": 7350, "affitto": 6050, "trasporti": 1580},
+            {"anno": 2005, "stipendio_medio": 33900, "alimentari": 10000, "affitto": 8250, "trasporti": 2150},
+            {"anno": 2020, "stipendio_medio": 44600, "alimentari": 12250, "affitto": 10300, "trasporti": 2700},
+            {"anno": 2025, "stipendio_medio": 48500, "alimentari": 13300, "affitto": 11700, "trasporti": 3000}
+        ],
+
+        "Spagna": [
+            {"anno": 1975, "stipendio_medio": 12500, "alimentari": 4400, "affitto": 2650, "trasporti": 800},
+            {"anno": 1990, "stipendio_medio": 16500, "alimentari": 6200, "affitto": 4650, "trasporti": 1200},
+            {"anno": 2005, "stipendio_medio": 23200, "alimentari": 8500, "affitto": 6400, "trasporti": 1650},
+            {"anno": 2020, "stipendio_medio": 30600, "alimentari": 10300, "affitto": 7950, "trasporti": 2050},
+            {"anno": 2025, "stipendio_medio": 33400, "alimentari": 11200, "affitto": 9050, "trasporti": 2300}
+        ],
+
+        "Regno Unito": [
+            {"anno": 1975, "stipendio_medio": 18000, "alimentari": 5300, "affitto": 3700, "trasporti": 1100},
+            {"anno": 1990, "stipendio_medio": 23500, "alimentari": 7500, "affitto": 6500, "trasporti": 1650},
+            {"anno": 2005, "stipendio_medio": 33000, "alimentari": 10200, "affitto": 8800, "trasporti": 2250},
+            {"anno": 2020, "stipendio_medio": 43800, "alimentari": 12500, "affitto": 11200, "trasporti": 2900},
+            {"anno": 2025, "stipendio_medio": 47800, "alimentari": 13600, "affitto": 12500, "trasporti": 3200}
+        ]
+
+    },
+
+    "target_italia": {
+
+        "Nativi italiani": [
+            {"anno": 1975, "stipendio_medio": 15000, "alimentari": 4900, "affitto": 2900, "trasporti": 900},
+            {"anno": 1990, "stipendio_medio": 19400, "alimentari": 6900, "affitto": 5200, "trasporti": 1350},
+            {"anno": 2005, "stipendio_medio": 26800, "alimentari": 9400, "affitto": 7100, "trasporti": 1800},
+            {"anno": 2020, "stipendio_medio": 34900, "alimentari": 11500, "affitto": 8800, "trasporti": 2300},
+            {"anno": 2025, "stipendio_medio": 37800, "alimentari": 12500, "affitto": 10000, "trasporti": 2550}
+        ],
+
+        "Seconda generazione": [
+            {"anno": 1975, "stipendio_medio": 13800, "alimentari": 4900, "affitto": 2900, "trasporti": 900},
+            {"anno": 1990, "stipendio_medio": 18100, "alimentari": 6900, "affitto": 5200, "trasporti": 1350},
+            {"anno": 2005, "stipendio_medio": 25100, "alimentari": 9400, "affitto": 7100, "trasporti": 1800},
+            {"anno": 2020, "stipendio_medio": 32600, "alimentari": 11500, "affitto": 8800, "trasporti": 2300},
+            {"anno": 2025, "stipendio_medio": 35400, "alimentari": 12500, "affitto": 10000, "trasporti": 2550}
+        ],
+
+        "18-29": [
+            {"anno": 1975, "stipendio_medio": 10800, "alimentari": 4900, "affitto": 2900, "trasporti": 900},
+            {"anno": 1990, "stipendio_medio": 14200, "alimentari": 6900, "affitto": 5200, "trasporti": 1350},
+            {"anno": 2005, "stipendio_medio": 20500, "alimentari": 9400, "affitto": 7100, "trasporti": 1800},
+            {"anno": 2020, "stipendio_medio": 26800, "alimentari": 11500, "affitto": 8800, "trasporti": 2300},
+            {"anno": 2025, "stipendio_medio": 29100, "alimentari": 12500, "affitto": 10000, "trasporti": 2550}
+        ],
+
+        "30-49": [
+            {"anno": 1975, "stipendio_medio": 15450, "alimentari": 4900, "affitto": 2900, "trasporti": 900},
+            {"anno": 1990, "stipendio_medio": 20100, "alimentari": 6900, "affitto": 5200, "trasporti": 1350},
+            {"anno": 2005, "stipendio_medio": 27900, "alimentari": 9400, "affitto": 7100, "trasporti": 1800},
+            {"anno": 2020, "stipendio_medio": 36300, "alimentari": 11500, "affitto": 8800, "trasporti": 2300},
+            {"anno": 2025, "stipendio_medio": 39400, "alimentari": 12500, "affitto": 10000, "trasporti": 2550}
+        ],
+
+        "50+": [
+            {"anno": 1975, "stipendio_medio": 16200, "alimentari": 4900, "affitto": 2900, "trasporti": 900},
+            {"anno": 1990, "stipendio_medio": 21000, "alimentari": 6900, "affitto": 5200, "trasporti": 1350},
+            {"anno": 2005, "stipendio_medio": 28700, "alimentari": 9400, "affitto": 7100, "trasporti": 1800},
+            {"anno": 2020, "stipendio_medio": 37100, "alimentari": 11500, "affitto": 8800, "trasporti": 2300},
+            {"anno": 2025, "stipendio_medio": 40200, "alimentari": 12500, "affitto": 10000, "trasporti": 2550}
+        ]
+
+    }
+}
