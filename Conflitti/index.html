@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stipendi e costo della vita</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>Stipendi e costo della vita</h1>
+
+    <div class="controlli">
+
+        <label>Paese:</label>
+        <select id="paese">
+            <option>Italia</option>
+            <option>Francia</option>
+            <option>Germania</option>
+            <option>Spagna</option>
+            <option>Regno Unito</option>
+        </select>
+
+        <label>Gruppo:</label>
+        <select id="target">
+            <option value="Tutti">Tutti</option>
+            <option value="Nativi italiani">Nativi italiani</option>
+            <option value="Seconda generazione">Seconda generazione</option>
+            <option value="18-29">18-29 anni</option>
+            <option value="30-49">30-49 anni</option>
+            <option value="50+">50 anni e oltre</option>
+        </select>
+
+        <button id="mostra">Mostra dati</button>
+
+    </div>
+
+    <p id="avviso"></p>
+
+    <h2>Dati</h2>
+
+    <div class="tabella">
+        <table>
+            <thead>
+                <tr>
+                    <th>Anno</th>
+                    <th>Stipendio medio</th>
+                    <th>Alimentari</th>
+                    <th>Affitto</th>
+                    <th>Trasporti</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabella"></tbody>
+        </table>
+    </div>
+
+    <h2>Andamento dello stipendio e del costo della vita</h2>
+
+    <div class="grafico">
+        <canvas id="grafico"></canvas>
+    </div>
+
+    <p class="nota">
+        I dati presenti sono dimostrativi e servono per provare
+        il funzionamento dell'applicazione.
+    </p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
